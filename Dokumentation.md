@@ -51,7 +51,7 @@ Durch Klick auf die Spaltennamen, kann die Liste beliebig sortiert werden. Durch
 Folgende Administratoreinstellungen sind für dieses Plugin möglich (Defaultwerte sind im Backend grau in eckigen Klammern dargestellt):
 
 #### Format
-- _Datumsformat_: Hier eine Zeichenkette zur Datumsformatierung eingeben, entsprechend der PHP [date()](Datumsformat: Hier eine Zeichenkette zur Datumsformatierung eingeben, entsprechend der PHP date() Funktion.) Funktion.
+- _Datumsformat_: Hier eine Zeichenkette zur Datumsformatierung eingeben, entsprechend der PHP [date()](http://php.net/manual/de/function.date.php) Funktion.
 
 ## Beispiel
 
