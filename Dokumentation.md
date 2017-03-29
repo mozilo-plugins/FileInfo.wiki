@@ -55,8 +55,6 @@ Folgende Administratoreinstellungen sind für dieses Plugin möglich (Defaultwer
 
 ## Beispiel
 
-#### Einzelbild einer Galerie
-
     {FileInfo|@=Develop/moziloCMS/Plugins:FileInfo_v0.0.2014-02-16.zip=@|#LINK#
      Datetyp: #TYPE#
      Dateigröße: #SIZE#
